@@ -1,8 +1,3 @@
-# Optimove-SDK-Flutter
-
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/optimove-tech/Optimove-SDK-Flutter?style=flat-square)](https://github.com/optimove-tech/Optimove-SDK-Flutter/releases/latest)
-![GitHub](https://img.shields.io/github/license/optimove-tech/Optimove-SDK-Flutter?style=flat-square)
-
 # Integration Guide
 
 In this guide we will discuss the steps to implement the Optimove Flutter SDK for your application.
