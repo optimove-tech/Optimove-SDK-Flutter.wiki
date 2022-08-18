@@ -173,16 +173,14 @@ For push delivery tracking, dismissed tracking and badges to work correctly you 
 The following sample code shows how to use Optimove to handle push notifications and deep links.
 
 ```dart
-Optimove.setPushOpenedHandler((push) {
+Optimove.setPushOpenedAndDeeplinkHandlers((push) {
     // Called when a user taps on a push notification or its action buttons
+}, (outcome) {
+    // Called when the app is opened with a deeplink
 });
 
 Optimove.setPushReceivedHandler((push) {
     // Called when a push is received with your app in the foreground
-});
-
-Optimove.setDeeplinkHandler((outcome) {
-    // Called when the app is opened with a deeplink
 });
 
 // When you are ready to request the push token from the user, call:
