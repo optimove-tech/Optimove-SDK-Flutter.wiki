@@ -27,7 +27,7 @@ The following sample code shows how to use Optimove to control the in-app button
 
 ```typescript
 Optimove.setInAppDeeplinkHandler((inAppButtonPress: InAppButtonPress) => {
-    // Called when a user taps on in-app button
+    // Called when a user taps on an in-app button
 });
 ```
 
