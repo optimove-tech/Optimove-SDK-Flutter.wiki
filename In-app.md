@@ -40,8 +40,9 @@ In-app messages can optionally be persisted in a user-level inbox for later retr
 To retrieve a list of messages from the user's inbox and present the first in the list, see the following example:
 
 ```typescript
-var items = await Optimove.getInboxItems();
-Optimove.presentInboxMessage(items.first);
+Optimove.inAppGetInboxItems().then((inboxItemsArray:InAppInboxItem[]) => {
+   Optimove.inAppPresentInboxMessage(items[]);
+}, error);
 ```
 
 ### Mark as read
