@@ -23,11 +23,11 @@ Optimove.updateConsentForUser(boolean)
 
 ## Deep-linking for In-App
 
-The following sample code shows how to use Optimove to control the in app buttons:
+The following sample code shows how to use Optimove to control the in-app buttons:
 
-```dart
-Optimove.setInAppDeeplinkHandler((data) {
-    // Called when a user taps on a push notification or its action buttons
+```typescript
+Optimove.setInAppDeeplinkHandler((inAppButtonPress: InAppButtonPress) => {
+    // Called when a user taps on in-app button
 });
 ```
 
