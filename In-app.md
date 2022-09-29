@@ -17,18 +17,18 @@ Setting `inAppConsentStrategy` to `auto-enroll` will automatically enroll all yo
 
 Setting `inAppConsentStrategy` to `explicit-by-user` will give you the option to manually control the consent of a user. You can control the consent by calling the following method:
 
-```typescript
-Optimove.inAppUpdateConsent(true);
+```dart
+Optimove.updateConsentForUser(boolean)
 ```
 
 ## Deep-linking for In-App
 
 The following sample code shows how to use Optimove to control the in-app buttons:
 
-```typescript
-Optimove.setInAppDeeplinkHandler((inAppButtonPress: InAppButtonPress) => {
-    // Called when a user taps on an in-app button
-});
+```dart
+Optimove.setInAppDeeplinkHandler((data) {
+    // Called when a user taps on a push notification or its action buttons
+}
 ```
 
 ## Using the In-App Inbox
@@ -39,10 +39,9 @@ In-app messages can optionally be persisted in a user-level inbox for later retr
 
 To retrieve a list of messages from the user's inbox and present the first in the list, see the following example:
 
-```typescript
-Optimove.inAppGetInboxItems().then((inboxItemsArray:InAppInboxItem[]) => {
-   Optimove.inAppPresentInboxMessage(items[]);
-}, error);
+```dart
+var items = await Optimove.getInboxItems();
+Optimove.presentInboxMessage(items.first);
 ```
 
 ### Mark as read
