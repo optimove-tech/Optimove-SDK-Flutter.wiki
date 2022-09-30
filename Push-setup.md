@@ -184,5 +184,5 @@ Optimove.setPushReceivedHandler((push) {
 });
 
 // When you are ready to request the push token from the user, call:
-Optimove.pushRequestToken();
+Optimove.pushRequestDeviceToken();
 ```
