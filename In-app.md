@@ -94,9 +94,9 @@ var summary = await Optimove.getInboxSummary();
 
 ### Get inbox item's image URL
 
-Each inbox item may have an image associated with it. `getImageUrl` returns a string url to the image or `null` if there is no image.
+Each inbox item may have an image associated with it. You can retrieve image url by doing:
 
 ```dart
 var items = await Optimove.getInboxItems();
-String url = items.first.getImageUrl();
+String url = items.first["imageUrl"];
 ```
