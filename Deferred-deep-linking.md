@@ -10,9 +10,7 @@ To use Deferred Deep Links with your Android app, toggle the switch next to Andr
 
 > Note that if you are publishing to Google Play and app signing by Google Play is enabled, you need to add two SHA256 fingerprints: one obtained from signing APK locally and one obtained from Google Play console. Fingerprints are necessary for deep linking into your app without showing a disambiguation dialog.
 
-## Project setup
-
-To integrate deep linking into your Android project, you have to complete the following steps.
+## ************** Android **************
 
 Add an intent filter to your main activity:
 
@@ -78,3 +76,19 @@ public class MyDeferredDeepLinkHandler implements DeferredDeepLinkHandlerInterfa
    }
 }
 ```
+
+## ************** iOS **************
+
+First, you need to associate a domain with your app. Note that the subdomain you specify here should match the one you specified on the deep link configuration page in the Mobile Marketing UI.
+
+Add the `Associated Domains` capability to your main app target. Set 'domains' to `applinks:{yourSubdomain}.lnk.click`
+
+Next, add the following to the `AppDelegate.swift` in your native project:
+
+```swift
+override func application(_ application: UIApplication, continue userActivity: NSUserActivity, restorationHandler: @escaping ([UIUserActivityRestoring]?) -> Void) -> Bool {
+        return Optimove.shared.application(application, continue: userActivity, restorationHandler: restorationHandler)
+    }
+}
+```
+
