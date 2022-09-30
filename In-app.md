@@ -27,7 +27,7 @@ The following sample code shows how to use Optimove to control the in-app button
 
 ```dart
 Optimove.setInAppDeeplinkHandler((data) {
-    // Called when a user taps on a push notification or its action buttons
+    // Called when a user taps on an in-app button
 }
 ```
 
