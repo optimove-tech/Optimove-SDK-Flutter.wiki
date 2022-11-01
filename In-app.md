@@ -18,7 +18,7 @@ Setting `inAppConsentStrategy` to `auto-enroll` will automatically enroll all yo
 Setting `inAppConsentStrategy` to `explicit-by-user` will give you the option to manually control the consent of a user. You can control the consent by calling the following method:
 
 ```dart
-Optimove.updateConsentForUser(boolean)
+Optimove.inAppUpdateConsent(boolean)
 ```
 
 ## Deep-linking for In-App
@@ -49,12 +49,12 @@ Optimove.presentInboxMessage(items.first);
 To mark a single or all inbox messages as read:
 
 ```dart
-var items = await Optimove.getInboxItems();
+var items = await Optimove.inAppGetInboxItems();
 
 //single
-Optimove.markAsRead(items.first);
+Optimove.inAppMarkAsRead(items.first);
 //all
-Optimove.markAllInboxItemsAsRead();
+Optimove.inAppMarkAllInboxItemsAsRead();
 ```
 
 ### Delete message
@@ -62,8 +62,8 @@ Optimove.markAllInboxItemsAsRead();
 You can also delete an in-app message from inbox:
 
 ```dart
-var items = await Optimove.getInboxItems();
-Optimove.deleteMessageFromInbox(items.first);
+var items = await Optimove.inAppGetInboxItems();
+Optimove.inAppDeleteMessageFromInbox(items.first);
 ```
 
 ### Inbox updated handler
@@ -89,7 +89,7 @@ Optimove.setOnInboxUpdatedHandler(() {
 You can retrieve an inbox summary as follows:
 
 ```dart
-var summary = await Optimove.getInboxSummary();
+var summary = await Optimove.inAppGetInboxSummary();
 ```
 
 ### Get inbox item's image URL
@@ -97,6 +97,6 @@ var summary = await Optimove.getInboxSummary();
 Each inbox item may have an image associated with it. You can retrieve image url by doing:
 
 ```dart
-var items = await Optimove.getInboxItems();
+var items = await Optimove.inAppGetInboxItems();
 String url = items.first["imageUrl"];
 ```
