@@ -8,6 +8,8 @@
 
 [Tracking events](Tracking-events)
 
+[Location and Beacons](Location-and-Beacons)
+
 # Mobile Messaging
 
 [Push Setup](push-setup)

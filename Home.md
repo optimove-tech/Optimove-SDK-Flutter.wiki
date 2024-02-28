@@ -7,6 +7,7 @@ In this guide we will discuss the steps to implement the Optimove Flutter SDK fo
 1. [Initializing the SDK](https://github.com/optimove-tech/Optimove-SDK-Flutter/wiki/Initializing-the-sdk)
 2. [Tracking customers](https://github.com/optimove-tech/Optimove-SDK-Flutter/wiki/Tracking-customers)
 3. [Tracking events](https://github.com/optimove-tech/Optimove-SDK-Flutter/wiki/Tracking-events)
+4. [Location and Beacons](Location-and-Beacons)
 
 ### Mobile Messaging
 
