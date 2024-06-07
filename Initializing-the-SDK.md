@@ -9,7 +9,7 @@ dependencies:
 
 ## 2. Initialization
 
-Depending on which features were enabled for your app you will be able to retreive the following credentials from your Mobile Marketing UI:
+Depending on which features were enabled for your app you will be able to retreive the following credentials from the Settings section of your Optimove UI:
 
 - **YOUR_OPTIMOVE_CREDENTIALS** – Your unique SDK token in order to identify your Optimove tenant
 - **YOUR_OPTIMOVE_MOBILE_CREDENTIALS** – The mobile config used to identify your app bundle
