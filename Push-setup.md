@@ -77,6 +77,23 @@ dependencies {
 // ADD THIS AT THE BOTTOM
 apply plugin: 'com.google.gms.google-services'
 ```
+
+### Changing the Push Icon
+
+To change the small push icon shown in the status bar on Android, you can provide the drawable resource name in the initialization json `optimove.json`:
+
+```json
+{
+  "optimoveCredentials": "YOUR_OPTIMOVE_CREDENTIALS",
+  "optimobileCredentials": "YOUR_OPTIMOVE_MOBILE_CREDENTIALS",
+  "inAppConsentStrategy": "in-app-disabled|auto-enroll|explicit-by-user",
+  "enableDeferredDeepLinking": false,
+  "pushAndroidIconResource": "YOUR_RESOURCE_NAME_ADDED_IN_ANDROID"
+}
+```
+
+> Make sure to comply with the [status bar icon guidelines](https://developer.android.com/guide/practices/ui_guidelines/icon_design_status_bar.html) so the icon renders correctly on all devices. In particular, using non-alpha channel icons can lead to issues on some devices. For help preparing assets, we suggest checking out the [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
+
 ## iOS
 
 To integrate into your iOS project, you have to complete the following steps:
