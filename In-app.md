@@ -100,3 +100,46 @@ Each inbox item may have an image associated with it. You can retrieve image url
 var items = await Optimove.inAppGetInboxItems();
 String url = items.first["imageUrl"];
 ```
+
+## Controlling In-app Message Display
+
+> SDK version 3.3.0+
+
+It is possible to temporarily pause & resume in-app message display. This can be useful to prevent in-apps showing on particular screens in your app or interrupting full-screen experiences.
+
+There are two in-app display modes defined:
+
+- `automatic` (the default): in-app messages are shown as soon as eligible
+- `paused`: in-app messages may be queued for display, but not shown to the user
+
+If display is paused, and then set to automatic, display is considered 'resumed' and any messages queued whilst the display was paused will be shown to the user as normal.
+
+### Setting the display mode
+
+You can use the following APIs to manipulate the in-app display mode:
+
+```dart 
+Optimove.inAppSetDisplayMode(OptimoveInAppDisplayMode.paused)
+Optimove.inAppSetDisplayMode(OptimoveInAppDisplayMode.automatic)
+```
+
+Changing display mode whilst an in-app message is showing will take effect once the current message is closed.
+
+Attempting to present an inbox item whilst display is paused will return a status enum indicating that display is paused, and the item is not presented.
+
+### Setting a default display mode
+
+If you don't want in-app messages to show whilst your app is loading, include in your `optimove.json` initialization `json` the `inAppDisplayMode` with `paused` value to pause in-app display by default:
+
+```
+{
+  ...
+  "inAppDisplayMode": "paused"
+}
+```
+
+Then, when you are ready to resume display, you can set the mode to automatic:
+
+```dart
+Optimove.inAppSetDisplayMode(OptimoveInAppDisplayMode.automatic)
+```
